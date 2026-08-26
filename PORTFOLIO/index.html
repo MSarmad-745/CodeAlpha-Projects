@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Muhammad Sarmad — Front End Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="logo">
+        <span class="dot"></span>M SARMAD<span class="accent"></span>
+      </div>
+      <ul class="nav-links">
+        <li>
+          <a href="#about"><span class="tag"></span>About</a>
+        </li>
+        <li>
+          <a href="#skills"><span class="tag"></span>Skills</a>
+        </li>
+        <li>
+          <a href="#projects"><span class="tag"></span>Projects</a>
+        </li>
+        <li>
+          <a href="#contact"><span class="tag"></span>Contact</a>
+        </li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <header id="home">
+      <div class="header-content">
+        <div class="header-left">
+          <img src="pic.jpeg" alt="Muhammad Sarmad" class="profile-pic" />
+          <div class="header-text">
+            <p class="eyebrow">FRONT END DEVELOPER</p>
+            <h1>Hi, I'm Muhammad Sarmad</h1>
+
+            <div class="terminal" aria-hidden="false">
+              <div class="terminal-bar">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <pre
+                class="terminal-body"
+              ><code><span class="kw">const</span> <span class="var">developer</span> = {
+  <span class="key">name</span>: <span class="str">"Muhammad Sarmad"</span>,
+  <span class="key">role</span>: <span class="str">"Front End Developer"</span>,
+  <span class="key">studies</span>: <span class="str">"Software Engineering @ SMIU"</span>,
+  <span class="key">currentlyLearning</span>: <span class="str">true</span>,
+};</code></pre>
+            </div>
+          </div>
+        </div>
+
+        <a href="MSARMADCV.pdf" class="btn btn-outline" download>Download CV</a>
+      </div>
+    </header>
+
+    <section id="about">
+      <div class="section-head">
+        <h2>About Me</h2>
+      </div>
+      <div class="about-text">
+        <p>
+          I'm a Software Engineering student at SMIU with a growing focus on web
+          development. I like turning ideas into clean, working interfaces and
+          I'm currently sharpening my skills across the front-end stack &mdash;
+          HTML, CSS, JavaScript, and the tools that go with them.
+        </p>
+        <p>
+          Every project is a chance to learn something new. My goal is simple:
+          keep building, keep improving, and grow into a developer who ships
+          work people actually enjoy using.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="section-head">
+        <h2>My Skills</h2>
+      </div>
+      <div class="skills-list">
+        <div class="skill-box">
+          <span class="skill-icon">🌐</span>
+          <span>HTML</span>
+        </div>
+        <div class="skill-box">
+          <span class="skill-icon">🎨</span>
+          <span>CSS</span>
+        </div>
+        <div class="skill-box">
+          <span class="skill-icon">⚡</span>
+          <span>JavaScript</span>
+        </div>
+        <div class="skill-box">
+          <span class="skill-icon">🔧</span>
+          <span>Git &amp; GitHub</span>
+        </div>
+        <div class="skill-box">
+          <span class="skill-icon">📱</span>
+          <span>Responsive Design</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="section-head">
+        <h2>My Projects</h2>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card">
+          <span class="project-tag">Web App</span>
+          <h3>Restaurant Site</h3>
+          <p>
+            A responsive restaurant landing page built with HTML, CSS and
+            JavaScript.
+          </p>
+          <a
+            href="https://resataurent.netlify.app/"
+            target="_blank"
+            rel="noopener"
+            >View Project →</a
+          >
+        </div>
+
+        <div class="project-card">
+          <span class="project-tag">Web App</span>
+          <h3>Project 2</h3>
+          <p>Short description of what this project is about.</p>
+          <a href="#" target="_blank" rel="noopener">View Project →</a>
+        </div>
+
+        <div class="project-card">
+          <span class="project-tag">Web App</span>
+          <h3>Project 3</h3>
+          <p>Short description of what this project is about.</p>
+          <a href="#" target="_blank" rel="noopener">View Project →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <div class="section-head">
+        <span class="file-tag">contact.txt</span>
+        <h2>Contact Me</h2>
+      </div>
+
+      <form id="contactForm">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <textarea
+          name="message"
+          placeholder="Your Message"
+          rows="5"
+          required
+        ></textarea>
+        <button type="submit" class="btn">Send Message</button>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+
+      <div class="social-links">
+        <a href="mailto:sarmaddars997@gmail.com">
+          <span class="social-icon">✉️</span> Email
+        </a>
+        <a href="https://github.com/MSarmad-745" target="_blank" rel="noopener">
+          <span class="social-icon">💻</span> GitHub
+        </a>
+        <a
+          href="https://www.linkedin.com/in/muhammad-sarmad-9b6468289/"
+          target="_blank"
+          rel="noopener"
+        >
+          <span class="social-icon">🔗</span> LinkedIn
+        </a>
+        <a
+          href="https://www.instagram.com/msarmad645/"
+          target="_blank"
+          rel="noopener"
+        >
+          <span class="social-icon">📷</span> Instagram
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      <p>
+        &copy; <span id="year"></span> Muhammad Sarmad. All rights reserved.
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
